@@ -12,4 +12,5 @@ GitUpdater is a mod that automatically updates other mods with github repos in t
 
 ## I want to modify the code!
 This program is under an [MIT License](https://mit-license.org). You are free to modify as you see fit.
+
 The mod starts at `UpdaterMod.cs`. `GitUpdaterCore.cs` contains logging and the basic features needed for the mod. `VerseExtensions.cs` adds static functions to help with UI.
